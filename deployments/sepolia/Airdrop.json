@@ -1,0 +1,440 @@
+{
+  "address": "0xa2280EB9c2e0fF7C83c83e295bd9d6d2C70942a2",
+  "abi": [
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "_token",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "owner",
+          "type": "address"
+        }
+      ],
+      "name": "OwnableInvalidOwner",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "account",
+          "type": "address"
+        }
+      ],
+      "name": "OwnableUnauthorizedAccount",
+      "type": "error"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "user",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "amount",
+          "type": "uint256"
+        }
+      ],
+      "name": "AirdropAmountSet",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "user",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "amount",
+          "type": "uint256"
+        }
+      ],
+      "name": "AirdropClaimed",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "previousOwner",
+          "type": "address"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "newOwner",
+          "type": "address"
+        }
+      ],
+      "name": "OwnershipTransferred",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "newToken",
+          "type": "address"
+        }
+      ],
+      "name": "TokenAddressUpdated",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "to",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "amount",
+          "type": "uint256"
+        }
+      ],
+      "name": "Withdraw",
+      "type": "event"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "name": "airdropAmounts",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "claim",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "name": "hasClaimed",
+      "outputs": [
+        {
+          "internalType": "bool",
+          "name": "",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "owner",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "renounceOwnership",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "_user",
+          "type": "address"
+        },
+        {
+          "internalType": "uint256",
+          "name": "_amount",
+          "type": "uint256"
+        }
+      ],
+      "name": "setAirdropAmount",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address[]",
+          "name": "_users",
+          "type": "address[]"
+        },
+        {
+          "internalType": "uint256[]",
+          "name": "_amounts",
+          "type": "uint256[]"
+        }
+      ],
+      "name": "setAirdropAmounts",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "_token",
+          "type": "address"
+        }
+      ],
+      "name": "setTokenAddress",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "token",
+      "outputs": [
+        {
+          "internalType": "contract IERC20",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "newOwner",
+          "type": "address"
+        }
+      ],
+      "name": "transferOwnership",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "_amount",
+          "type": "uint256"
+        }
+      ],
+      "name": "withdrawETH",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "_amount",
+          "type": "uint256"
+        }
+      ],
+      "name": "withdrawToken",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "stateMutability": "payable",
+      "type": "receive"
+    }
+  ],
+  "transactionHash": "0x1761861e8b0ddc85faac5061f2feb88e79479eeb95d03ca29e801e81f66a2949",
+  "receipt": {
+    "to": null,
+    "from": "0xC568b21DeF10a89622440218b8E76e4750899f43",
+    "contractAddress": "0xa2280EB9c2e0fF7C83c83e295bd9d6d2C70942a2",
+    "transactionIndex": 46,
+    "gasUsed": "706104",
+    "logsBloom": "0x01000000000000000000000000000000000000000000000000800000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000001000000000000000000000001000000000000020000000000000000000800000000000000000000000040000000400000000000000001000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000000",
+    "blockHash": "0x1aa6384ccba697b1577339b87f300a15c3e1fc155c3dd68f5d5c6ee2c681c174",
+    "transactionHash": "0x1761861e8b0ddc85faac5061f2feb88e79479eeb95d03ca29e801e81f66a2949",
+    "logs": [
+      {
+        "transactionIndex": 46,
+        "blockNumber": 9451256,
+        "transactionHash": "0x1761861e8b0ddc85faac5061f2feb88e79479eeb95d03ca29e801e81f66a2949",
+        "address": "0xa2280EB9c2e0fF7C83c83e295bd9d6d2C70942a2",
+        "topics": [
+          "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
+          "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "0x000000000000000000000000c568b21def10a89622440218b8e76e4750899f43"
+        ],
+        "data": "0x",
+        "logIndex": 53,
+        "blockHash": "0x1aa6384ccba697b1577339b87f300a15c3e1fc155c3dd68f5d5c6ee2c681c174"
+      }
+    ],
+    "blockNumber": 9451256,
+    "cumulativeGasUsed": "13017207",
+    "status": 1,
+    "byzantium": true
+  },
+  "args": [
+    "0x7ba59eDfcb58513334bafb9b654D4BDb1D7b2730"
+  ],
+  "numDeployments": 1,
+  "solcInputHash": "980d8a73581b2870be5fcc8ef2d61714",
+  "metadata": "{\"compiler\":{\"version\":\"0.8.28+commit.7893614a\"},\"language\":\"Solidity\",\"output\":{\"abi\":[{\"inputs\":[{\"internalType\":\"address\",\"name\":\"_token\",\"type\":\"address\"}],\"stateMutability\":\"nonpayable\",\"type\":\"constructor\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"owner\",\"type\":\"address\"}],\"name\":\"OwnableInvalidOwner\",\"type\":\"error\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"account\",\"type\":\"address\"}],\"name\":\"OwnableUnauthorizedAccount\",\"type\":\"error\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"user\",\"type\":\"address\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"amount\",\"type\":\"uint256\"}],\"name\":\"AirdropAmountSet\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"user\",\"type\":\"address\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"amount\",\"type\":\"uint256\"}],\"name\":\"AirdropClaimed\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"previousOwner\",\"type\":\"address\"},{\"indexed\":true,\"internalType\":\"address\",\"name\":\"newOwner\",\"type\":\"address\"}],\"name\":\"OwnershipTransferred\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"newToken\",\"type\":\"address\"}],\"name\":\"TokenAddressUpdated\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"to\",\"type\":\"address\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"amount\",\"type\":\"uint256\"}],\"name\":\"Withdraw\",\"type\":\"event\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"name\":\"airdropAmounts\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"claim\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"name\":\"hasClaimed\",\"outputs\":[{\"internalType\":\"bool\",\"name\":\"\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"owner\",\"outputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"renounceOwnership\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"_user\",\"type\":\"address\"},{\"internalType\":\"uint256\",\"name\":\"_amount\",\"type\":\"uint256\"}],\"name\":\"setAirdropAmount\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address[]\",\"name\":\"_users\",\"type\":\"address[]\"},{\"internalType\":\"uint256[]\",\"name\":\"_amounts\",\"type\":\"uint256[]\"}],\"name\":\"setAirdropAmounts\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"_token\",\"type\":\"address\"}],\"name\":\"setTokenAddress\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"token\",\"outputs\":[{\"internalType\":\"contract IERC20\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"newOwner\",\"type\":\"address\"}],\"name\":\"transferOwnership\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"_amount\",\"type\":\"uint256\"}],\"name\":\"withdrawETH\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"_amount\",\"type\":\"uint256\"}],\"name\":\"withdrawToken\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"stateMutability\":\"payable\",\"type\":\"receive\"}],\"devdoc\":{\"errors\":{\"OwnableInvalidOwner(address)\":[{\"details\":\"The owner is not a valid owner account. (eg. `address(0)`)\"}],\"OwnableUnauthorizedAccount(address)\":[{\"details\":\"The caller account is not authorized to perform an operation.\"}]},\"kind\":\"dev\",\"methods\":{\"owner()\":{\"details\":\"Returns the address of the current owner.\"},\"renounceOwnership()\":{\"details\":\"Leaves the contract without owner. It will not be possible to call `onlyOwner` functions. Can only be called by the current owner. NOTE: Renouncing ownership will leave the contract without an owner, thereby disabling any functionality that is only available to the owner.\"},\"transferOwnership(address)\":{\"details\":\"Transfers ownership of the contract to a new account (`newOwner`). Can only be called by the current owner.\"}},\"version\":1},\"userdoc\":{\"kind\":\"user\",\"methods\":{},\"version\":1}},\"settings\":{\"compilationTarget\":{\"contracts/Airdrop.sol\":\"Airdrop\"},\"evmVersion\":\"paris\",\"libraries\":{},\"metadata\":{\"bytecodeHash\":\"ipfs\",\"useLiteralContent\":true},\"optimizer\":{\"enabled\":true,\"runs\":1000},\"remappings\":[],\"viaIR\":true},\"sources\":{\"@openzeppelin/contracts/access/Ownable.sol\":{\"content\":\"// SPDX-License-Identifier: MIT\\n// OpenZeppelin Contracts (last updated v5.0.0) (access/Ownable.sol)\\n\\npragma solidity ^0.8.20;\\n\\nimport {Context} from \\\"../utils/Context.sol\\\";\\n\\n/**\\n * @dev Contract module which provides a basic access control mechanism, where\\n * there is an account (an owner) that can be granted exclusive access to\\n * specific functions.\\n *\\n * The initial owner is set to the address provided by the deployer. This can\\n * later be changed with {transferOwnership}.\\n *\\n * This module is used through inheritance. It will make available the modifier\\n * `onlyOwner`, which can be applied to your functions to restrict their use to\\n * the owner.\\n */\\nabstract contract Ownable is Context {\\n    address private _owner;\\n\\n    /**\\n     * @dev The caller account is not authorized to perform an operation.\\n     */\\n    error OwnableUnauthorizedAccount(address account);\\n\\n    /**\\n     * @dev The owner is not a valid owner account. (eg. `address(0)`)\\n     */\\n    error OwnableInvalidOwner(address owner);\\n\\n    event OwnershipTransferred(address indexed previousOwner, address indexed newOwner);\\n\\n    /**\\n     * @dev Initializes the contract setting the address provided by the deployer as the initial owner.\\n     */\\n    constructor(address initialOwner) {\\n        if (initialOwner == address(0)) {\\n            revert OwnableInvalidOwner(address(0));\\n        }\\n        _transferOwnership(initialOwner);\\n    }\\n\\n    /**\\n     * @dev Throws if called by any account other than the owner.\\n     */\\n    modifier onlyOwner() {\\n        _checkOwner();\\n        _;\\n    }\\n\\n    /**\\n     * @dev Returns the address of the current owner.\\n     */\\n    function owner() public view virtual returns (address) {\\n        return _owner;\\n    }\\n\\n    /**\\n     * @dev Throws if the sender is not the owner.\\n     */\\n    function _checkOwner() internal view virtual {\\n        if (owner() != _msgSender()) {\\n            revert OwnableUnauthorizedAccount(_msgSender());\\n        }\\n    }\\n\\n    /**\\n     * @dev Leaves the contract without owner. It will not be possible to call\\n     * `onlyOwner` functions. Can only be called by the current owner.\\n     *\\n     * NOTE: Renouncing ownership will leave the contract without an owner,\\n     * thereby disabling any functionality that is only available to the owner.\\n     */\\n    function renounceOwnership() public virtual onlyOwner {\\n        _transferOwnership(address(0));\\n    }\\n\\n    /**\\n     * @dev Transfers ownership of the contract to a new account (`newOwner`).\\n     * Can only be called by the current owner.\\n     */\\n    function transferOwnership(address newOwner) public virtual onlyOwner {\\n        if (newOwner == address(0)) {\\n            revert OwnableInvalidOwner(address(0));\\n        }\\n        _transferOwnership(newOwner);\\n    }\\n\\n    /**\\n     * @dev Transfers ownership of the contract to a new account (`newOwner`).\\n     * Internal function without access restriction.\\n     */\\n    function _transferOwnership(address newOwner) internal virtual {\\n        address oldOwner = _owner;\\n        _owner = newOwner;\\n        emit OwnershipTransferred(oldOwner, newOwner);\\n    }\\n}\\n\",\"keccak256\":\"0xff6d0bb2e285473e5311d9d3caacb525ae3538a80758c10649a4d61029b017bb\",\"license\":\"MIT\"},\"@openzeppelin/contracts/token/ERC20/IERC20.sol\":{\"content\":\"// SPDX-License-Identifier: MIT\\n// OpenZeppelin Contracts (last updated v5.1.0) (token/ERC20/IERC20.sol)\\n\\npragma solidity ^0.8.20;\\n\\n/**\\n * @dev Interface of the ERC-20 standard as defined in the ERC.\\n */\\ninterface IERC20 {\\n    /**\\n     * @dev Emitted when `value` tokens are moved from one account (`from`) to\\n     * another (`to`).\\n     *\\n     * Note that `value` may be zero.\\n     */\\n    event Transfer(address indexed from, address indexed to, uint256 value);\\n\\n    /**\\n     * @dev Emitted when the allowance of a `spender` for an `owner` is set by\\n     * a call to {approve}. `value` is the new allowance.\\n     */\\n    event Approval(address indexed owner, address indexed spender, uint256 value);\\n\\n    /**\\n     * @dev Returns the value of tokens in existence.\\n     */\\n    function totalSupply() external view returns (uint256);\\n\\n    /**\\n     * @dev Returns the value of tokens owned by `account`.\\n     */\\n    function balanceOf(address account) external view returns (uint256);\\n\\n    /**\\n     * @dev Moves a `value` amount of tokens from the caller's account to `to`.\\n     *\\n     * Returns a boolean value indicating whether the operation succeeded.\\n     *\\n     * Emits a {Transfer} event.\\n     */\\n    function transfer(address to, uint256 value) external returns (bool);\\n\\n    /**\\n     * @dev Returns the remaining number of tokens that `spender` will be\\n     * allowed to spend on behalf of `owner` through {transferFrom}. This is\\n     * zero by default.\\n     *\\n     * This value changes when {approve} or {transferFrom} are called.\\n     */\\n    function allowance(address owner, address spender) external view returns (uint256);\\n\\n    /**\\n     * @dev Sets a `value` amount of tokens as the allowance of `spender` over the\\n     * caller's tokens.\\n     *\\n     * Returns a boolean value indicating whether the operation succeeded.\\n     *\\n     * IMPORTANT: Beware that changing an allowance with this method brings the risk\\n     * that someone may use both the old and the new allowance by unfortunate\\n     * transaction ordering. One possible solution to mitigate this race\\n     * condition is to first reduce the spender's allowance to 0 and set the\\n     * desired value afterwards:\\n     * https://github.com/ethereum/EIPs/issues/20#issuecomment-263524729\\n     *\\n     * Emits an {Approval} event.\\n     */\\n    function approve(address spender, uint256 value) external returns (bool);\\n\\n    /**\\n     * @dev Moves a `value` amount of tokens from `from` to `to` using the\\n     * allowance mechanism. `value` is then deducted from the caller's\\n     * allowance.\\n     *\\n     * Returns a boolean value indicating whether the operation succeeded.\\n     *\\n     * Emits a {Transfer} event.\\n     */\\n    function transferFrom(address from, address to, uint256 value) external returns (bool);\\n}\\n\",\"keccak256\":\"0xe06a3f08a987af6ad2e1c1e774405d4fe08f1694b67517438b467cecf0da0ef7\",\"license\":\"MIT\"},\"@openzeppelin/contracts/utils/Context.sol\":{\"content\":\"// SPDX-License-Identifier: MIT\\n// OpenZeppelin Contracts (last updated v5.0.1) (utils/Context.sol)\\n\\npragma solidity ^0.8.20;\\n\\n/**\\n * @dev Provides information about the current execution context, including the\\n * sender of the transaction and its data. While these are generally available\\n * via msg.sender and msg.data, they should not be accessed in such a direct\\n * manner, since when dealing with meta-transactions the account sending and\\n * paying for execution may not be the actual sender (as far as an application\\n * is concerned).\\n *\\n * This contract is only required for intermediate, library-like contracts.\\n */\\nabstract contract Context {\\n    function _msgSender() internal view virtual returns (address) {\\n        return msg.sender;\\n    }\\n\\n    function _msgData() internal view virtual returns (bytes calldata) {\\n        return msg.data;\\n    }\\n\\n    function _contextSuffixLength() internal view virtual returns (uint256) {\\n        return 0;\\n    }\\n}\\n\",\"keccak256\":\"0x493033a8d1b176a037b2cc6a04dad01a5c157722049bbecf632ca876224dd4b2\",\"license\":\"MIT\"},\"contracts/Airdrop.sol\":{\"content\":\"// SPDX-License-Identifier: MIT\\r\\npragma solidity ^0.8.20;\\r\\n\\r\\n/*\\r\\n    Ownable: cung c\\u1ea5p bi\\u1ebfn owner v\\u00e0 modifier onlyOwner\\r\\n    -> D\\u00f9ng \\u0111\\u1ec3 gi\\u1edbi h\\u1ea1n ch\\u1ec9 admin m\\u1edbi \\u0111\\u01b0\\u1ee3c g\\u1ecdi m\\u1ed9t s\\u1ed1 h\\u00e0m\\r\\n*/\\r\\nimport \\\"@openzeppelin/contracts/access/Ownable.sol\\\";\\r\\n\\r\\n/*\\r\\n    IERC20: giao di\\u1ec7n c\\u1ee7a token ERC20\\r\\n    -> D\\u00f9ng \\u0111\\u1ec3 t\\u01b0\\u01a1ng t\\u00e1c v\\u1edbi token c\\u00f3 s\\u1eb5n (transfer, balanceOf, ...)\\r\\n    -> Kh\\u00f4ng d\\u00f9ng ERC20 v\\u00ec ERC20 l\\u00e0 contract tri\\u1ec3n khai \\u0111\\u1ec3 t\\u1ea1o token m\\u1edbi,\\r\\n       c\\u00f2n \\u1edf \\u0111\\u00e2y ta ch\\u1ec9 t\\u01b0\\u01a1ng t\\u00e1c v\\u1edbi token \\u0111\\u00e3 deploy \\u1edf ngo\\u00e0i.\\r\\n*/\\r\\nimport \\\"@openzeppelin/contracts/token/ERC20/IERC20.sol\\\";\\r\\n\\r\\ncontract Airdrop is Ownable {\\r\\n    // Token ERC20 s\\u1ebd \\u0111\\u01b0\\u1ee3c airdrop\\r\\n    IERC20 public token;\\r\\n\\r\\n    // S\\u1ed1 l\\u01b0\\u1ee3ng token m\\u00e0 m\\u1ed7i user \\u0111\\u01b0\\u1ee3c claim\\r\\n    mapping(address => uint256) public airdropAmounts;\\r\\n\\r\\n    // \\u0110\\u00e1nh d\\u1ea5u user \\u0111\\u00e3 claim hay ch\\u01b0a (\\u0111\\u1ec3 tr\\u00e1nh claim 2 l\\u1ea7n)\\r\\n    mapping(address => bool) public hasClaimed;\\r\\n\\r\\n    // ====== Event \\u0111\\u1ec3 log ra ngo\\u00e0i (minh b\\u1ea1ch, d\\u1ec5 theo d\\u00f5i) ======\\r\\n    event TokenAddressUpdated(address indexed newToken);\\r\\n    event AirdropAmountSet(address indexed user, uint256 amount);\\r\\n    event AirdropClaimed(address indexed user, uint256 amount);\\r\\n    event Withdraw(address indexed to, uint256 amount);\\r\\n\\r\\n    // ----- Constructor -----\\r\\n    // Truy\\u1ec1n \\u0111\\u1ecba ch\\u1ec9 token ERC20 ngay khi deploy contract\\r\\n    constructor(address _token) Ownable(msg.sender) {\\r\\n        require(_token != address(0), \\\"Invalid token address\\\");\\r\\n        token = IERC20(_token);\\r\\n    }\\r\\n\\r\\n    // ----- Admin function: thay token n\\u1ebfu c\\u1ea7n -----\\r\\n    function setTokenAddress(address _token) external onlyOwner {\\r\\n        require(_token != address(0), \\\"Invalid token address\\\");\\r\\n        token = IERC20(_token);\\r\\n        emit TokenAddressUpdated(_token);\\r\\n    }\\r\\n\\r\\n    // ----- Admin function: set s\\u1ed1 token cho 1 user -----\\r\\n    function setAirdropAmount(address _user, uint256 _amount) external onlyOwner {\\r\\n        require(_user != address(0), \\\"Invalid user address\\\");\\r\\n        airdropAmounts[_user] = _amount;\\r\\n        emit AirdropAmountSet(_user, _amount);\\r\\n    }\\r\\n\\r\\n    // ----- Admin function: set h\\u00e0ng lo\\u1ea1t user + amount (batch) -----\\r\\n    // _users v\\u00e0 _amounts ph\\u1ea3i t\\u01b0\\u01a1ng \\u1ee9ng 1-1\\r\\n    function setAirdropAmounts(\\r\\n        address[] calldata _users,\\r\\n        uint256[] calldata _amounts\\r\\n    ) external onlyOwner {\\r\\n        require(_users.length == _amounts.length, \\\"Length mismatch\\\");\\r\\n        for (uint256 i = 0; i < _users.length; i++) {\\r\\n            require(_users[i] != address(0), \\\"Invalid user address\\\");\\r\\n            airdropAmounts[_users[i]] = _amounts[i];\\r\\n            emit AirdropAmountSet(_users[i], _amounts[i]);\\r\\n        }\\r\\n    }\\r\\n\\r\\n    // ----- User function: t\\u1ef1 claim token -----\\r\\n    function claim() external {\\r\\n        uint256 amount = airdropAmounts[msg.sender];\\r\\n        require(amount > 0, \\\"No tokens to claim\\\");           // Ki\\u1ec3m tra c\\u00f3 \\u0111\\u01b0\\u1ee3c nh\\u1eadn hay kh\\u00f4ng\\r\\n        require(!hasClaimed[msg.sender], \\\"Already claimed\\\"); // Tr\\u00e1nh claim 2 l\\u1ea7n\\r\\n\\r\\n        hasClaimed[msg.sender] = true;                       // \\u0110\\u00e1nh d\\u1ea5u \\u0111\\u00e3 claim\\r\\n        token.transfer(msg.sender, amount);                  // G\\u1eedi token cho user\\r\\n\\r\\n        emit AirdropClaimed(msg.sender, amount);\\r\\n    }\\r\\n\\r\\n    // ----- Admin function: withdraw token c\\u00f2n d\\u01b0 v\\u1ec1 v\\u00ed owner -----\\r\\n    function withdrawToken(uint256 _amount) external onlyOwner {\\r\\n        require(_amount > 0, \\\"Amount must be > 0\\\");\\r\\n        uint256 balance = token.balanceOf(address(this));\\r\\n        require(balance >= _amount, \\\"Insufficient balance\\\");\\r\\n        token.transfer(owner(), _amount);\\r\\n        emit Withdraw(owner(), _amount);\\r\\n    }\\r\\n\\r\\n    // ----- Admin function: withdraw ETH n\\u1ebfu contract c\\u00f3 ETH -----\\r\\n    function withdrawETH(uint256 _amount) external onlyOwner {\\r\\n        require(_amount > 0, \\\"Amount must be > 0\\\");\\r\\n        uint256 balance = address(this).balance;\\r\\n        require(balance >= _amount, \\\"Insufficient ETH\\\");\\r\\n        payable(owner()).transfer(_amount);\\r\\n        emit Withdraw(owner(), _amount);\\r\\n    }\\r\\n\\r\\n    // ----- Cho ph\\u00e9p contract nh\\u1eadn ETH -----\\r\\n    receive() external payable {}\\r\\n}\\r\\n\",\"keccak256\":\"0xf8cdb601a9a752a5c85b394a365cfb519b62e0f5790033f9de0a4e4f9d9ba993\",\"license\":\"MIT\"}},\"version\":1}",
+  "bytecode": "0x60803461012157601f610c2c38819003918201601f19168301916001600160401b038311848410176101265780849260209460405283398101031261012157516001600160a01b0381169081900361012157331561010b5760008054336001600160a01b03198216811783556040519290916001600160a01b0316907f8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e09080a381156100c95750600180546001600160a01b031916919091179055604051610aef908161013d8239f35b62461bcd60e51b815260206004820152601560248201527f496e76616c696420746f6b656e206164647265737300000000000000000000006044820152606490fd5b631e4fbdf760e01b600052600060045260246000fd5b600080fd5b634e487b7160e01b600052604160045260246000fdfe6080604052600436101561001b575b361561001957600080fd5b005b60003560e01c806318121d6a146107b057806326a4e8d2146106f65780633b29f629146106815780634e71d92d1461050457806350baa62214610366578063715018a61461030057806373b2e80e146102c15780638da5cb5b1461029a578063cdc324a914610260578063f14210a61461017f578063f2fde38b146100d05763fc0c546a0361000e57346100cb5760003660031901126100cb5760206001600160a01b0360015416604051908152f35b600080fd5b346100cb5760203660031901126100cb576001600160a01b036100f1610941565b6100f9610a77565b168015610150576001600160a01b036000548273ffffffffffffffffffffffffffffffffffffffff19821617600055167f8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0600080a3005b7f1e4fbdf700000000000000000000000000000000000000000000000000000000600052600060045260246000fd5b346100cb5760203660031901126100cb5760043561019b610a77565b80156101a78115610a2c565b81471061021c57600080808481946001600160a01b03835416908390610213575bf115610207577f884edad9ce6fa2440d8a54cc123490eb96d2768479d49ff9c7366125a942436460206001600160a01b036000541692604051908152a2005b6040513d6000823e3d90fd5b506108fc6101c8565b606460405162461bcd60e51b815260206004820152601060248201527f496e73756666696369656e7420455448000000000000000000000000000000006044820152fd5b346100cb5760203660031901126100cb576001600160a01b03610281610941565b1660005260026020526020604060002054604051908152f35b346100cb5760003660031901126100cb5760206001600160a01b0360005416604051908152f35b346100cb5760203660031901126100cb576001600160a01b036102e2610941565b166000526003602052602060ff604060002054166040519015158152f35b346100cb5760003660031901126100cb57610319610a77565b60006001600160a01b03815473ffffffffffffffffffffffffffffffffffffffff1981168355167f8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e08280a3005b346100cb5760203660031901126100cb57600435610382610a77565b61038d811515610a2c565b6001600160a01b03600154166040517f70a08231000000000000000000000000000000000000000000000000000000008152306004820152602081602481855afa80156102075783916000916104cf575b501061048b576000805460405163a9059cbb60e01b81526001600160a01b0390911660048201526024810184905291602091839160449183915af180156102075761045e575b507f884edad9ce6fa2440d8a54cc123490eb96d2768479d49ff9c7366125a942436460206001600160a01b036000541692604051908152a2005b61047f9060203d602011610484575b61047781836109dc565b810190610a14565b610424565b503d61046d565b606460405162461bcd60e51b815260206004820152601460248201527f496e73756666696369656e742062616c616e63650000000000000000000000006044820152fd5b9150506020813d6020116104fc575b816104eb602093836109dc565b810103126100cb57829051846103de565b3d91506104de565b346100cb5760003660031901126100cb57336000526002602052604060002054801561063d5733600052600360205260ff604060002054166105f9573360005260036020526040600020600160ff198254161790556001600160a01b03600154166020604051809263a9059cbb60e01b82528160008161059e883360048401602090939291936001600160a01b0360408201951681520152565b03925af18015610207576105dc575b506040519081527f650e45f04ef8a0c267b2f78d983913f69ae3a353b2b32de5429307522be0ab5560203392a2005b6105f49060203d6020116104845761047781836109dc565b6105ad565b606460405162461bcd60e51b815260206004820152600f60248201527f416c726561647920636c61696d656400000000000000000000000000000000006044820152fd5b606460405162461bcd60e51b815260206004820152601260248201527f4e6f20746f6b656e7320746f20636c61696d00000000000000000000000000006044820152fd5b346100cb5760403660031901126100cb5761069a610941565b7f2f15ccc0c0da1b583b2469496d7794f9f58bd4599bd5f886a3a1bcba2cc048f960206001600160a01b03602435936106d1610a77565b16926106de841515610991565b836000526002825280604060002055604051908152a2005b346100cb5760203660031901126100cb576001600160a01b03610717610941565b61071f610a77565b16801561076c578073ffffffffffffffffffffffffffffffffffffffff1960015416176001557f2f0c7f17be551d1f4566672cd67adbe50173e96632f56ff80d80acc4ac00f328600080a2005b606460405162461bcd60e51b815260206004820152601560248201527f496e76616c696420746f6b656e206164647265737300000000000000000000006044820152fd5b346100cb5760403660031901126100cb5760043567ffffffffffffffff81116100cb576107e1903690600401610910565b60243567ffffffffffffffff81116100cb57610801903690600401610910565b9261080a610a77565b8383036108cc5760005b83811061081d57005b806108466001600160a01b0361083e6108396001958988610957565b61097d565b161515610991565b610851818786610957565b356001600160a01b03610868610839848988610957565b166000526002602052604060002055610885610839828786610957565b7f2f15ccc0c0da1b583b2469496d7794f9f58bd4599bd5f886a3a1bcba2cc048f960206001600160a01b036108bb858b8a610957565b35936040519485521692a201610814565b606460405162461bcd60e51b815260206004820152600f60248201527f4c656e677468206d69736d6174636800000000000000000000000000000000006044820152fd5b9181601f840112156100cb5782359167ffffffffffffffff83116100cb576020808501948460051b0101116100cb57565b600435906001600160a01b03821682036100cb57565b91908110156109675760051b0190565b634e487b7160e01b600052603260045260246000fd5b356001600160a01b03811681036100cb5790565b1561099857565b606460405162461bcd60e51b815260206004820152601460248201527f496e76616c6964207573657220616464726573730000000000000000000000006044820152fd5b90601f8019910116810190811067ffffffffffffffff8211176109fe57604052565b634e487b7160e01b600052604160045260246000fd5b908160209103126100cb575180151581036100cb5790565b15610a3357565b606460405162461bcd60e51b815260206004820152601260248201527f416d6f756e74206d757374206265203e203000000000000000000000000000006044820152fd5b6001600160a01b03600054163303610a8b57565b7f118cdaa7000000000000000000000000000000000000000000000000000000006000523360045260246000fdfea2646970667358221220ad62c1172d5117da0ebae357d7d01d65592db07f76efb500c45075aea415133964736f6c634300081c0033",
+  "deployedBytecode": "0x6080604052600436101561001b575b361561001957600080fd5b005b60003560e01c806318121d6a146107b057806326a4e8d2146106f65780633b29f629146106815780634e71d92d1461050457806350baa62214610366578063715018a61461030057806373b2e80e146102c15780638da5cb5b1461029a578063cdc324a914610260578063f14210a61461017f578063f2fde38b146100d05763fc0c546a0361000e57346100cb5760003660031901126100cb5760206001600160a01b0360015416604051908152f35b600080fd5b346100cb5760203660031901126100cb576001600160a01b036100f1610941565b6100f9610a77565b168015610150576001600160a01b036000548273ffffffffffffffffffffffffffffffffffffffff19821617600055167f8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0600080a3005b7f1e4fbdf700000000000000000000000000000000000000000000000000000000600052600060045260246000fd5b346100cb5760203660031901126100cb5760043561019b610a77565b80156101a78115610a2c565b81471061021c57600080808481946001600160a01b03835416908390610213575bf115610207577f884edad9ce6fa2440d8a54cc123490eb96d2768479d49ff9c7366125a942436460206001600160a01b036000541692604051908152a2005b6040513d6000823e3d90fd5b506108fc6101c8565b606460405162461bcd60e51b815260206004820152601060248201527f496e73756666696369656e7420455448000000000000000000000000000000006044820152fd5b346100cb5760203660031901126100cb576001600160a01b03610281610941565b1660005260026020526020604060002054604051908152f35b346100cb5760003660031901126100cb5760206001600160a01b0360005416604051908152f35b346100cb5760203660031901126100cb576001600160a01b036102e2610941565b166000526003602052602060ff604060002054166040519015158152f35b346100cb5760003660031901126100cb57610319610a77565b60006001600160a01b03815473ffffffffffffffffffffffffffffffffffffffff1981168355167f8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e08280a3005b346100cb5760203660031901126100cb57600435610382610a77565b61038d811515610a2c565b6001600160a01b03600154166040517f70a08231000000000000000000000000000000000000000000000000000000008152306004820152602081602481855afa80156102075783916000916104cf575b501061048b576000805460405163a9059cbb60e01b81526001600160a01b0390911660048201526024810184905291602091839160449183915af180156102075761045e575b507f884edad9ce6fa2440d8a54cc123490eb96d2768479d49ff9c7366125a942436460206001600160a01b036000541692604051908152a2005b61047f9060203d602011610484575b61047781836109dc565b810190610a14565b610424565b503d61046d565b606460405162461bcd60e51b815260206004820152601460248201527f496e73756666696369656e742062616c616e63650000000000000000000000006044820152fd5b9150506020813d6020116104fc575b816104eb602093836109dc565b810103126100cb57829051846103de565b3d91506104de565b346100cb5760003660031901126100cb57336000526002602052604060002054801561063d5733600052600360205260ff604060002054166105f9573360005260036020526040600020600160ff198254161790556001600160a01b03600154166020604051809263a9059cbb60e01b82528160008161059e883360048401602090939291936001600160a01b0360408201951681520152565b03925af18015610207576105dc575b506040519081527f650e45f04ef8a0c267b2f78d983913f69ae3a353b2b32de5429307522be0ab5560203392a2005b6105f49060203d6020116104845761047781836109dc565b6105ad565b606460405162461bcd60e51b815260206004820152600f60248201527f416c726561647920636c61696d656400000000000000000000000000000000006044820152fd5b606460405162461bcd60e51b815260206004820152601260248201527f4e6f20746f6b656e7320746f20636c61696d00000000000000000000000000006044820152fd5b346100cb5760403660031901126100cb5761069a610941565b7f2f15ccc0c0da1b583b2469496d7794f9f58bd4599bd5f886a3a1bcba2cc048f960206001600160a01b03602435936106d1610a77565b16926106de841515610991565b836000526002825280604060002055604051908152a2005b346100cb5760203660031901126100cb576001600160a01b03610717610941565b61071f610a77565b16801561076c578073ffffffffffffffffffffffffffffffffffffffff1960015416176001557f2f0c7f17be551d1f4566672cd67adbe50173e96632f56ff80d80acc4ac00f328600080a2005b606460405162461bcd60e51b815260206004820152601560248201527f496e76616c696420746f6b656e206164647265737300000000000000000000006044820152fd5b346100cb5760403660031901126100cb5760043567ffffffffffffffff81116100cb576107e1903690600401610910565b60243567ffffffffffffffff81116100cb57610801903690600401610910565b9261080a610a77565b8383036108cc5760005b83811061081d57005b806108466001600160a01b0361083e6108396001958988610957565b61097d565b161515610991565b610851818786610957565b356001600160a01b03610868610839848988610957565b166000526002602052604060002055610885610839828786610957565b7f2f15ccc0c0da1b583b2469496d7794f9f58bd4599bd5f886a3a1bcba2cc048f960206001600160a01b036108bb858b8a610957565b35936040519485521692a201610814565b606460405162461bcd60e51b815260206004820152600f60248201527f4c656e677468206d69736d6174636800000000000000000000000000000000006044820152fd5b9181601f840112156100cb5782359167ffffffffffffffff83116100cb576020808501948460051b0101116100cb57565b600435906001600160a01b03821682036100cb57565b91908110156109675760051b0190565b634e487b7160e01b600052603260045260246000fd5b356001600160a01b03811681036100cb5790565b1561099857565b606460405162461bcd60e51b815260206004820152601460248201527f496e76616c6964207573657220616464726573730000000000000000000000006044820152fd5b90601f8019910116810190811067ffffffffffffffff8211176109fe57604052565b634e487b7160e01b600052604160045260246000fd5b908160209103126100cb575180151581036100cb5790565b15610a3357565b606460405162461bcd60e51b815260206004820152601260248201527f416d6f756e74206d757374206265203e203000000000000000000000000000006044820152fd5b6001600160a01b03600054163303610a8b57565b7f118cdaa7000000000000000000000000000000000000000000000000000000006000523360045260246000fdfea2646970667358221220ad62c1172d5117da0ebae357d7d01d65592db07f76efb500c45075aea415133964736f6c634300081c0033",
+  "devdoc": {
+    "errors": {
+      "OwnableInvalidOwner(address)": [
+        {
+          "details": "The owner is not a valid owner account. (eg. `address(0)`)"
+        }
+      ],
+      "OwnableUnauthorizedAccount(address)": [
+        {
+          "details": "The caller account is not authorized to perform an operation."
+        }
+      ]
+    },
+    "kind": "dev",
+    "methods": {
+      "owner()": {
+        "details": "Returns the address of the current owner."
+      },
+      "renounceOwnership()": {
+        "details": "Leaves the contract without owner. It will not be possible to call `onlyOwner` functions. Can only be called by the current owner. NOTE: Renouncing ownership will leave the contract without an owner, thereby disabling any functionality that is only available to the owner."
+      },
+      "transferOwnership(address)": {
+        "details": "Transfers ownership of the contract to a new account (`newOwner`). Can only be called by the current owner."
+      }
+    },
+    "version": 1
+  },
+  "userdoc": {
+    "kind": "user",
+    "methods": {},
+    "version": 1
+  },
+  "storageLayout": {
+    "storage": [
+      {
+        "astId": 8,
+        "contract": "contracts/Airdrop.sol:Airdrop",
+        "label": "_owner",
+        "offset": 0,
+        "slot": "0",
+        "type": "t_address"
+      },
+      {
+        "astId": 264,
+        "contract": "contracts/Airdrop.sol:Airdrop",
+        "label": "token",
+        "offset": 0,
+        "slot": "1",
+        "type": "t_contract(IERC20)225"
+      },
+      {
+        "astId": 268,
+        "contract": "contracts/Airdrop.sol:Airdrop",
+        "label": "airdropAmounts",
+        "offset": 0,
+        "slot": "2",
+        "type": "t_mapping(t_address,t_uint256)"
+      },
+      {
+        "astId": 272,
+        "contract": "contracts/Airdrop.sol:Airdrop",
+        "label": "hasClaimed",
+        "offset": 0,
+        "slot": "3",
+        "type": "t_mapping(t_address,t_bool)"
+      }
+    ],
+    "types": {
+      "t_address": {
+        "encoding": "inplace",
+        "label": "address",
+        "numberOfBytes": "20"
+      },
+      "t_bool": {
+        "encoding": "inplace",
+        "label": "bool",
+        "numberOfBytes": "1"
+      },
+      "t_contract(IERC20)225": {
+        "encoding": "inplace",
+        "label": "contract IERC20",
+        "numberOfBytes": "20"
+      },
+      "t_mapping(t_address,t_bool)": {
+        "encoding": "mapping",
+        "key": "t_address",
+        "label": "mapping(address => bool)",
+        "numberOfBytes": "32",
+        "value": "t_bool"
+      },
+      "t_mapping(t_address,t_uint256)": {
+        "encoding": "mapping",
+        "key": "t_address",
+        "label": "mapping(address => uint256)",
+        "numberOfBytes": "32",
+        "value": "t_uint256"
+      },
+      "t_uint256": {
+        "encoding": "inplace",
+        "label": "uint256",
+        "numberOfBytes": "32"
+      }
+    }
+  }
+}

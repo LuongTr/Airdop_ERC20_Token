@@ -36,11 +36,16 @@ const reportGas = process.env.REPORT_GAS;
  */
 module.exports = {
   networks: {
+    "hardhat": {},
     "sepolia": {
       url: "https://eth-sepolia.public.blastapi.io",
+      // chainId: 11155111,
+      // accounts: [testnetPrivateKey],
+      // timeout: 40000,
+      //url: process.env.SEPOLIA_RPC,
+      accounts: [process.env.PRIVATE_KEY],
       chainId: 11155111,
-      accounts: [testnetPrivateKey],
-      timeout: 40000,
+      timeout: 40000
     },
     "ethereum": {
       url: "https://eth-mainnet.public.blastapi.io",
@@ -80,9 +85,7 @@ module.exports = {
     runOnCompile: true,
   },
   etherscan: {
-    apiKey: {
-      "mainnet": "",
-    }
+    apiKey: process.env.ETHERSCAN_API_KEY
   },
   sourcify: {
     // Disabled by default

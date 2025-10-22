@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Airdrop DApp</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/ethers@6.7.1/dist/ethers.umd.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Airdrop DApp</h1>
+
+    <div class="wallet-box">
+      <button id="connectBtn">Connect Wallet</button>
+      <button id="switchBtn" style="display:none;">Switch Account</button>
+      <p><strong>Connected:</strong> <span id="walletAddress">Not Connected</span></p>
+    </div>
+
+    <hr>
+
+    <!-- USER PANEL -->
+    <div class="section">
+      <h2>User Panel</h2>
+      <p><strong>Claimable Amount:</strong> <span id="claimAmount">-</span> MTK</p>
+      <p><strong>Status:</strong> <span id="claimStatus">-</span></p>
+      <p><strong>Your Token Balance:</strong> <span id="userBalance">-</span> MTK</p>
+      <button id="claimBtn" disabled>Claim</button>
+    </div>
+
+    <hr>
+
+    <!-- ADMIN PANEL -->
+    <div class="section" id="adminSection" style="display:none;">
+      <h2>Admin Panel</h2>
+      <p><strong>You are the owner.</strong></p>
+
+      <!-- NEW: Balances summary -->
+      <div class="card">
+        <h3>Contract Summary</h3>
+        <p><strong>Owner Balance:</strong> <span id="ownerBalance">-</span> MTK</p>
+        <p><strong>Contract Balance:</strong> <span id="contractBalance">-</span> MTK</p>
+        <p><strong>Total Claimed:</strong> <span id="totalClaimed">-</span> MTK</p>
+        <p><strong>Remaining (after withdraw):</strong> <span id="remaining">-</span> MTK</p>
+      </div>
+
+      <div class="card">
+        <h3>Set Airdrop for User</h3>
+        <input type="text" id="airdropUser" placeholder="User Address" />
+        <input type="text" id="airdropAmount" placeholder="Amount (Token)" />
+        <button id="setAirdropBtn">Set Airdrop Amount</button>
+      </div>
+
+      <div class="card">
+        <h3>Withdraw Token</h3>
+        <input type="text" id="withdrawTokenAmount" placeholder="Amount" />
+        <button id="withdrawTokenBtn">Withdraw Token</button>
+      </div>
+
+      <!-- <div class="card">
+        <h3>Withdraw ETH</h3>
+        <input type="text" id="withdrawETHAmount" placeholder="Amount (ETH)" />
+        <button id="withdrawETHBtn">Withdraw ETH</button>
+      </div> -->
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
